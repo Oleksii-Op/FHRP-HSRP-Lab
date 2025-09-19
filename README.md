@@ -17,6 +17,7 @@ demonstrates a hands-on lab for configuring HSRP in a Cisco networking environme
 4. [Gateway Load Balancing Protocol (GLBP)](#gateway-load-balancing-protocol-glbp)  
 5. [Lab – HSRP Configuration](#lab--hsrp-configuration)  
    - [Topology](#topology)  
+   - [Script](#script-to-run-all-configs)
    - [Router Configuration](#router-configuration)  
    - [End-Host Configuration](#end-host-configuration)  
    - [Verifying Interfaces](#verifying-interfaces)  
@@ -95,6 +96,17 @@ This lab demonstrates configuring **HSRP** on a subnet with R2 (standby) and R3 
 ![HSRP Topology](ccna-hsrp-1.png)
 
 ---
+
+### Script to run all configs
+
+```shell
+python3 -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+
+# Verify port configuration matches your GNS3 setup
+python3 script.py
+```
 
 ### Router Configuration
 
